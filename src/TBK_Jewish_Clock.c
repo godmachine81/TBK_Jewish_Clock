@@ -287,13 +287,15 @@ void updateMoonAndSun() {
   text_layer_set_text(&moonLayer, moonString);
   
   // ******************* SUN TIMES
-  sunriseTime = hours2Minutes(calcSunRise(currentPblTime.tm_year, currentPblTime.tm_mon+1, currentPblTime.tm_mday, LATITUDE, LONGITUDE, 91.0f));
-  sunsetTime = hours2Minutes(calcSunSet(currentPblTime.tm_year, currentPblTime.tm_mon+1, currentPblTime.tm_mday, LATITUDE, LONGITUDE, 91.0f));
+//  sunriseTime = hours2Minutes(calcSunRise(currentPblTime.tm_year, currentPblTime.tm_mon+1, currentPblTime.tm_mday, LATITUDE, LONGITUDE, 91.0f));
+//  sunsetTime = hours2Minutes(calcSunSet(currentPblTime.tm_year, currentPblTime.tm_mon+1, currentPblTime.tm_mday, LATITUDE, LONGITUDE, 91.0f));
+    
+    hdate_get_utc_sun_time(currentPblTime.tm_mday, currentPblTime.tm_mon+1, currentPblTime.tm_year, LATITUDE, LONGITUDE, &sunriseTime, &sunsetTime);
 	hatsotTime = (sunriseTime+sunsetTime)/2;
   
   adjustTimezone(&sunriseTime);
   adjustTimezone(&sunsetTime);
-	adjustTimezone(&hatsotTime);
+  adjustTimezone(&hatsotTime);
   
   displayTime(sunriseTime, &sunriseLayer, sunriseString, sizeof(sunriseString));
   displayTime(hatsotTime, &hatsotLayer, hatsotString, sizeof(hatsotString));
