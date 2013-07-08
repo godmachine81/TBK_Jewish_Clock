@@ -29,9 +29,9 @@
 //#define TIMEZONE (+2)
 
 // BNEI BRAK
- #define LATITUDE    (32.081261)
- #define LONGITUDE 	(34.826726)
- #define TIMEZONE (+2)
+// #define LATITUDE    (32.081261)
+// #define LONGITUDE 	(34.826726)
+// #define TIMEZONE (+2)
 
 // Paris
 //#define LATITUDE    (48.856638)
@@ -39,9 +39,9 @@
 //#define TIMEZONE (+1)
 
 // New York, NY
-//#define LATITUDE    (40.714353)
-//#define LONGITUDE 	(-74.005973)
-//#define TIMEZONE (-5)
+#define LATITUDE    (40.714353)
+#define LONGITUDE 	(-74.005973)
+#define TIMEZONE (-5)
 
 // Toronto
 //#define LATITUDE (43.6481)

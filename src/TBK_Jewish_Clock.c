@@ -249,6 +249,9 @@ void updateMoonAndSun() {
     
     if(moonphase_number < 1) {    // new moon
         moonChar = '0';
+#ifndef REVERSED
+        moonChar = 'N';
+#endif
     } else {
         int offset = moonphase_number - 1;
 #ifndef REVERSED
